@@ -1,0 +1,1 @@
+Esta é a documentação dedicada à versão java da [sdk panamah](https://sdk.panamah.io/)
